@@ -1,0 +1,3 @@
+# Tkinter e sqlite3 já vêm com Python (na maioria das instalações)
+# Este ficheiro existe apenas para cumprir boas práticas de repositório.
+
